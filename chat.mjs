@@ -113,7 +113,7 @@ export function initChat() {
   const menu = document.createElement("dialog");
   menu.className = "ff-chat-menu";
   menu.setAttribute("aria-label", "Chat menu");
-  menu.innerHTML = `<header><span class="sr-only">Menu</span><button type="button" aria-label="Close menu">✕</button></header><nav aria-label="Website"><a href="/index.html">Home</a><a href="/how-it-works.html">How it works</a><a href="/privacy.html">Privacy</a><a href="/about.html">About</a><a href="/coming-soon.html">Coming soon</a><a href="/faq.html">FAQ</a></nav><div class="ff-chat-menu-actions"><button type="button" data-chat-new>New chat</button><button type="button" data-chat-return>Return to website</button></div><p>A private initiative. Not affiliated with any government or EU institution.</p>`;
+  menu.innerHTML = `<header><span class="sr-only">Menu</span><button type="button" aria-label="Close menu">✕</button></header><nav aria-label="Website"><a href="/index.html">Home</a><a href="/how-it-works.html">How it works</a><a href="/lines.html">Lines</a><a href="/privacy.html">Privacy</a><a href="/about.html">About</a><a href="/coming-soon.html">Coming soon</a><a href="/faq.html">FAQ</a></nav><div class="ff-chat-menu-actions"><button type="button" data-chat-new>New chat</button><button type="button" data-chat-return>Return to website</button></div><p>A private initiative. Not affiliated with any government or EU institution.</p>`;
   document.body.append(menu);
   const input = chat.querySelector("textarea"), form = chat.querySelector("form"), send = chat.querySelector(".ff-chat-send");
   const log = chat.querySelector(".ff-chat-messages"), scroll = chat.querySelector(".ff-chat-scroll");
